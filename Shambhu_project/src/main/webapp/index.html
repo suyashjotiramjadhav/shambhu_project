@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfoilio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">My Portfolio Website </h1>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="greeting">Hello.</p>
+                    <h2>I'm Shambhuraj Pawar</h2>
+                    <h1>Computer Engineering Student </h1>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">My Projects</a>
+                      
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="shambhu.jpg" alt="Jensen Omega" class="hero-image">
+                    </div>
+            </div>
+        </section>
+
+        <section class="tech-stack-section">
+            <div class="container">
+                <ul class="tech-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JAVA</li>
+                    <li>C</li>
+                    <li>CPP</li>
+                    <li>DBMS</li>
+                    <li>DS</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container about-container">
+                <div class="about-left">
+                    <div class="service-item">
+                        <i class="fas fa-code"></i>
+                        <h3>Website Development</h3>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>App Development</h3>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h2>About me</h2>
+                    <p>
+                        Hi, I’m <b>Shambhuraj  Pawar</b>, an aspiring <b>Computer Engineer</b> passionate about 
+  building modern, responsive, and user-friendly websites.  
+  I enjoy working with <b>HTML, CSS, JavaScript, and Java</b>, and I’m constantly 
+  learning new technologies to improve my skills.  
+  My goal is to design clean interfaces, write efficient code, and develop 
+  impactful projects that solve real-world problems.  
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>2 +</h3>
+                            <p>Completed Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5 +</h3>
+                            <p>Technical Skills</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100 %</h3>
+                            <p>Learning Dedication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <img src="https://img.freepik.com/premium-vector/black-background-with-word-racing-it_384468-2040.jpg" alt="Project Thumbnail">
+                        <div class="card-content">
+                            <h3>Word Racing</h3>
+                            <p>using python and html</p>
+                            <a href="#" class="btn primary-btn">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://media.licdn.com/dms/image/v2/D5612AQE-JxGCYdYpeA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1693330036198?e=2147483647&v=beta&t=xZknAYX_mx-IeOXTIL06a2Fcuh2PWUVQH3FqDMa7ZWM" alt="Project Thumbnail">
+                        <div class="card-content">
+                            <h3>Student Result Management</h3>
+                            <p>using numpy and python language</p>
+                            <a href="#" class="btn primary-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-content-simple">
+                    <h2>Get in Touch</h2>
+                    <p>
+                        Have a project in mind or just want to chat?
+                        <br>
+                        The best way to reach me is via email.
+                    </p>
+                    <a href="https://workspace.google.com/intl/en-US/gmail/" class="email-link">
+                        <i class="fas fa-envelope"></i> sohanshiv7@gmail.com
+                    </a>
+                    <div class="social-links">
+                        <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/sp_pawar_1010/?next=%2F&hl=en" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Jensen Omega. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const hamburger = document.querySelector('.hamburger-menu');
+            const navLinks = document.querySelector('.nav-links');
+
+            hamburger.addEventListener('click', function () {
+                navLinks.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
